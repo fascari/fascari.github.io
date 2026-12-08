@@ -227,7 +227,7 @@
     <section class="section">
       <h2 class="section-title">Summary</h2>
       <p class="summary">
-        <strong>Go</strong> backend engineer with 15+ years in production systems, working on pricing, logistics, and fiscal records. <strong>Java</strong> for over a decade, <strong>Go</strong> since 2022. Designed a <strong>Go</strong> pricing engine at <strong>McGraw Hill</strong>. Built <strong>Go</strong> services at <strong>Mercado Livre</strong> for Mercado Envíos, a pipeline shipping <strong>3.7M items/day</strong> across LATAM.
+        Backend engineer with 15+ years building production systems for pricing, logistics and fiscal records, in <strong>Java</strong> for over a decade and in <strong>Go</strong> since 2022. Designed an offer pricing engine in Go at <strong>McGraw Hill</strong> and built Go services at <strong>Mercado Livre</strong> for Mercado Envíos, a pipeline shipping <strong>3.7M items per day</strong> across LATAM.
       </p>
     </section>
 
@@ -267,8 +267,10 @@
             <div class="job-title">Senior Engineer, <span class="company">McGraw Hill</span> <span class="location">· USA, Remote</span><span class="job-meta"> · Sep 2024 - Present</span></div>
           </div>
           <ul>
-            <li>Architected a DDD-based <strong>Go</strong> pricing engine to replace offer logic that lived in four separate sources. Reduced pricing errors by <strong>30%</strong> and cut manual operational effort by <strong>40%</strong>.</li>
-            <li>Designed serverless <strong>AWS</strong> workflows to replace manual financial processes using <strong>Lambda</strong>, SQS/SNS, and event-driven state machines. Built custom <strong>New Relic</strong> dashboards. The service processed <strong>2.17M requests in 6 months</strong> at <strong>Apdex 0.99</strong>.</li>
+            <li>Designed a DDD-based <strong>Go</strong> pricing engine from scratch, replacing offer logic spread across four sources with one service the commercial team controls.</li>
+            <li>Run the service on <strong>ECS Fargate</strong> behind an ALB, using blue/green releases for zero-downtime deploys and a <strong>Kafka</strong> consumer plus scheduled jobs for asynchronous work.</li>
+            <li>Built serverless <strong>AWS</strong> workflows with Lambda, SQS/SNS and event-driven state machines that replaced manual financial processes. Added <strong>New Relic</strong> dashboards that tie p95/p99 latency to business events such as pricing rule changes.</li>
+            <li>Serve as the team's reference for AI-assisted engineering and build the <strong>agentic AI skills</strong> it uses for code analysis, design review and implementation.</li>
           </ul>
         </div>
 
@@ -278,9 +280,10 @@
             <div class="job-title">Senior Engineer, <span class="company">Mercado Livre</span> <span class="location">· Brazil, Remote</span><span class="job-meta"> · Jan 2022 - Sep 2024</span></div>
           </div>
           <ul>
-            <li>Built a <strong>TypeScript</strong> BFF to aggregate and decorate data from <strong>Mercado Envíos</strong> and <strong>Mercado Pago</strong> backends. Served frontend clients and partner systems through a consistent API contract. Coordinated shipping forecast and payment flow integrations across LATAM's largest marketplace.</li>
-            <li>Implemented event-driven <strong>Go</strong> microservices for the <strong>Mercado Envíos</strong> logistics pipeline shipping <strong>3.7M items per day across LATAM</strong> within a squad p99 budget of 100-200ms. Led technical reviews and owned critical shipment flows end-to-end.</li>
-            <li>Owned the package-vs-vehicle cost calculation for the daily logistics plan. Replaced spreadsheets with systematic carrier contract analysis that eliminated unnecessary truck reservations.</li>
+            <li>Built event-driven <strong>Go</strong> microservices for <strong>Mercado Envíos</strong> logistics in five LATAM countries within a squad p99 budget of 100-200ms. The services covered weekly carrier trip forecasting, driver and vehicle assignment, and next-day fleet sizing.</li>
+            <li>Owned the D+1 vehicle mix recommendation engine that sized next-day carrier capacity for a pipeline shipping <strong>3.7M items per day</strong>. It replaced spreadsheet-based package-vs-vehicle analysis that had caused unnecessary truck reservations.</li>
+            <li>Owned the real-time feed to the Yard Management System that controls truck gate-in and gate-out at distribution centers, where a failure stopped trucks with no fallback. Was on call for the shipment pipeline.</li>
+            <li>Built a <strong>TypeScript</strong> BFF integrating <strong>Mercado Envíos</strong> with <strong>Mercado Pago</strong>, so mobile and partner clients use one API contract for shipping and payment data.</li>
           </ul>
         </div>
 
@@ -290,7 +293,8 @@
             <div class="job-title">Software Architect, <span class="company">Ambev Tech</span> <span class="location">· Brazil, Remote</span><span class="job-meta"> · May 2021 - Jan 2022</span></div>
           </div>
           <ul>
-            <li>Operated fiscal document issuance (CT-e, MDF-e, NF-e) across <strong>AB InBev</strong>'s distribution network covering <strong>89 centers</strong>, <strong>207 distributors</strong>, and <strong>1M points of sale</strong>. Led a migration to Azure cloud and completed security remediation to <strong>AB InBev</strong> standards.</li>
+            <li>Owned fiscal document issuance (CT-e, MDF-e, NF-e) for <strong>AB InBev</strong>'s Brazilian network of <strong>89 distribution centers</strong>, <strong>207 distributors</strong> and <strong>1M points of sale</strong>, from emission to reconciliation with SEFAZ. Was on call for a pipeline where one outage could block an entire distribution center.</li>
+            <li>Led the strangler migration from on-premises to <strong>Microsoft Azure</strong> and the security remediation to AB InBev standards, which eliminated all critical SonarQube alerts.</li>
           </ul>
         </div>
 
@@ -300,9 +304,9 @@
             <div class="job-title">Software Architect / Senior Developer, <span class="company">Betha Systems</span> <span class="location">· Brazil, On-site</span><span class="job-meta"> · Jan 2010 - May 2021</span></div>
           </div>
           <ul>
-            <li>Progressed from senior developer to architect over 11 years. Led technical and architecture decisions across engineering teams. Served as dedicated architect for one product squad across 6 core municipal finance modules for 3 years.</li>
-            <li>Designed and operated government financial systems for <strong>850+ municipalities</strong> across <strong>23 states</strong>, including accounting, treasury, and fiscal transparency. Enforced engineering quality gates with 0% critical defects and 80%+ test coverage.</li>
-            <li>Migrated from J2EE monoliths to a multi-tenant cloud architecture serving <strong>3,000+ public agencies</strong> without interrupting active fiscal operations.</li>
+            <li>Progressed from senior developer to architect over 11 years. Led technical and architecture decisions across engineering teams and served 3 years as dedicated architect for 6 core municipal finance modules.</li>
+            <li>Built public-sector accounting and tax platforms for <strong>850+ municipalities</strong> in <strong>23 states</strong> under Brazil's PCASP and LRF rules, including ISS and IPTU tax engines with versioned rules per municipality and fiscal period.</li>
+            <li>Migrated J2EE monoliths on Oracle and Sybase to multi-tenant <strong>Spring Boot</strong> microservices on <strong>PostgreSQL</strong> for <strong>3,000+ public agencies</strong> without interrupting fiscal operations. Used <strong>Kafka</strong> for the data migration and moved deploys from <strong>monthly to daily</strong>.</li>
           </ul>
         </div>
 
@@ -313,7 +317,7 @@
     <section class="section">
       <h2 class="section-title">Writing &amp; Open Source</h2>
       <p class="thought">
-      Publishes technical articles on <strong>Go internals</strong>, concurrency, and OpenTelemetry at <a href="https://felipeascari.dev">felipeascari.dev</a>, Medium, dev.to, and LinkedIn. Built <a href="https://github.com/fascari/cashback-platform">cashback-platform</a>, a Go monorepo that issues ERC-20 cashback tokens on Ethereum with go-ethereum, Solidity, NATS JetStream, and gRPC. Also built and maintains <a href="https://github.com/fascari/ai-config">ai-config</a>, a library of agentic AI workflows and LLM tooling.
+      Write technical articles on <strong>Go internals</strong>, concurrency and OpenTelemetry at <a href="https://felipeascari.dev">felipeascari.dev</a>, Medium, dev.to and LinkedIn. Built <a href="https://github.com/fascari/cashback-platform">cashback-platform</a>, a Go monorepo that issues ERC-20 cashback tokens on Ethereum with go-ethereum, Solidity, NATS JetStream and gRPC. Maintain open <a href="https://felipeascari.dev/skills/">AI agent skills</a> for software engineering that cover the development flow and Go practices.
       </p>
     </section>
 
