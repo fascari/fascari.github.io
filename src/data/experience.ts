@@ -24,11 +24,11 @@ export const experience: ExperienceEntry[] = [
     company: 'xAI',
     role: 'AI Expert Trainer',
     rolePt: 'AI Expert Trainer',
-    period: 'Apr 2026 - Jun 2026 (Part-time, while at McGraw Hill)',
+    period: 'Apr 2026 - Jun 2026',
     description:
-      'Part-time contract via micro1. Evaluated Go repositories and ranked model outputs from Grok and Claude Opus. Submitted original Go projects as evaluation benchmarks for model training data.',
+      'Contract via micro1. Evaluated Go repositories and ranked model outputs from Grok and Claude Opus. Submitted original Go projects as evaluation benchmarks for model training data.',
     descriptionPt:
-      'Contrato part-time via micro1. Avaliou repositórios Go e ranqueou respostas do Grok e do Claude Opus. Enviou projetos Go originais como benchmarks de avaliação para dados de treino.',
+      'Contrato via micro1. Avaliou repositórios Go e ranqueou respostas do Grok e do Claude Opus. Enviou projetos Go originais como benchmarks de avaliação para dados de treino.',
   },
   {
     company: 'Mercado Livre',
