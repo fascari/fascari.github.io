@@ -19,7 +19,12 @@ const { t, lang } = Astro.props;
     </div>
     <div class="projects-grid">
       {projects.map((p) => (
-        <a class="project-card" href={p.url} target="_blank" rel="noopener noreferrer">
+        <a
+          class:list={['project-card', { featured: p.featured }]}
+          href={p.url}
+          {...(p.featured ? {} : { target: '_blank', rel: 'noopener noreferrer' })}
+        >
+          {p.featured && <span class="card-badge">{t.featured}</span>}
           <div class="card-top">
             <span class="card-name">{p.name}</span>
             <span class="card-arrow">↗</span>
@@ -29,6 +34,7 @@ const { t, lang } = Astro.props;
             {p.tags.map((tag) => (
               <span class="card-tag">{tag}</span>
             ))}
+            {p.linkLabel && <span class="card-link">{p.linkLabel} →</span>}
           </div>
         </a>
       ))}
@@ -118,6 +124,46 @@ const { t, lang } = Astro.props;
     padding: 3px 10px;
     width: fit-content;
     letter-spacing: 0.02em;
+  }
+
+  .project-card.featured {
+    grid-column: 1 / -1;
+    padding: 30px;
+    border-color: var(--accent-border);
+    background:
+      radial-gradient(120% 140% at 0% 0%, rgba(56, 189, 248, 0.10), transparent 55%),
+      var(--bg-card);
+    box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.06), 0 12px 40px rgba(56, 189, 248, 0.06);
+  }
+
+  .project-card.featured .card-name {
+    font-size: 1.35rem;
+    letter-spacing: -0.02em;
+  }
+
+  .project-card.featured .card-desc {
+    font-size: 0.98rem;
+    max-width: 760px;
+  }
+
+  .card-badge {
+    width: fit-content;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--bg);
+    background: var(--accent);
+    border-radius: 99px;
+    padding: 3px 10px;
+  }
+
+  .card-link {
+    margin-left: auto;
+    align-self: center;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--accent);
   }
 
   @media (max-width: 640px) {

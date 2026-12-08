@@ -1,0 +1,132 @@
+---
+import type { Translations } from '../i18n/translations';
+
+interface Props {
+  t: Translations['agentSkills'];
+}
+
+const { t } = Astro.props;
+---
+
+<section id="skills">
+  <div class="section-wrapper">
+    <div class="section-header">
+      <span class="section-label">{t.label}</span>
+      <h2 class="section-title">{t.title}</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="skills-panel">
+      <p class="skills-lead">{t.lead}</p>
+      <p class="skills-body">{t.body}</p>
+      <div class="skills-points">
+        {t.points.map((p) => (
+          <div class="skills-point">
+            <span class="point-title">{p.title}</span>
+            <p>{p.text}</p>
+          </div>
+        ))}
+      </div>
+      <div class="skills-actions">
+        <a class="btn-primary" href="/skills/">{t.browse} →</a>
+        <a class="btn-secondary" href="https://github.com/fascari/skills" target="_blank" rel="noopener noreferrer">{t.source} ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  section {
+    padding-top: 80px;
+  }
+
+  .skills-panel {
+    border: 1px solid var(--accent-border);
+    border-radius: var(--radius);
+    padding: 32px;
+    background:
+      radial-gradient(120% 140% at 0% 0%, rgba(56, 189, 248, 0.09), transparent 55%),
+      var(--bg-card);
+  }
+
+  .skills-lead {
+    font-size: 1.15rem;
+    color: var(--text);
+    line-height: 1.6;
+    max-width: 780px;
+    margin-bottom: 14px;
+  }
+
+  .skills-body {
+    font-size: 1rem;
+    color: var(--text-muted);
+    line-height: 1.8;
+    max-width: 780px;
+  }
+
+  .skills-points {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin-top: 28px;
+  }
+
+  .skills-point {
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+    background: rgba(12, 12, 12, 0.4);
+  }
+
+  .point-title {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--accent);
+    margin-bottom: 6px;
+  }
+
+  .skills-point p {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+  }
+
+  .skills-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 28px;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    font-size: 0.9rem;
+    font-weight: 600;
+    border-radius: 99px;
+    padding: 10px 20px;
+    transition: opacity 0.15s, border-color 0.15s;
+  }
+
+  .btn-primary {
+    background: var(--accent);
+    color: var(--bg);
+  }
+
+  .btn-primary:hover {
+    opacity: 0.9;
+  }
+
+  .btn-secondary {
+    border: 1px solid var(--border-hover);
+    color: var(--text);
+  }
+
+  .btn-secondary:hover {
+    border-color: var(--accent-border);
+  }
+
+  @media (max-width: 760px) {
+    .skills-points { grid-template-columns: 1fr; }
+    .skills-panel { padding: 24px; }
+  }
+</style>

@@ -10,6 +10,7 @@ export interface Translations {
     stack: string;
     work: string;
     projects: string;
+    skills: string;
     articles: string;
     carousels: string;
     contact: string;
@@ -23,6 +24,15 @@ export interface Translations {
     title: string;
     bio: string;
   };
+  agentSkills: {
+    label: string;
+    title: string;
+    lead: string;
+    body: string;
+    points: { title: string; text: string }[];
+    browse: string;
+    source: string;
+  };
   techStack: {
     label: string;
     title: string;
@@ -35,6 +45,7 @@ export interface Translations {
   projects: {
     label: string;
     title: string;
+    featured: string;
   };
   articles: {
     label: string;
@@ -70,18 +81,32 @@ export const translations: Record<Lang, Translations> = {
       stack: 'Stack',
       work: 'Work',
       projects: 'Projects',
+      skills: 'Skills',
       articles: 'Articles',
       carousels: 'Posts',
       contact: 'Contact',
     },
     hero: {
       eyebrow: 'Senior Software Engineer',
-      bio: "15+ years in software engineering. Since 2022 building high-throughput distributed systems in Go, in environments where correctness and uptime matter.",
+      bio: "I've built software for more than 15 years, in Go since 2022, on high-volume distributed systems where a wrong number costs real money.",
     },
     about: {
       label: 'Background',
       title: 'About me',
-      bio: "Started with Dataflex, building ERP and logistics software for freight companies. A decade in Java, mostly in public accounting: municipal tax systems, fiscal documents, the kind of software that has to be right. Then logistics at Ambev, and high-volume shipment systems at Mercado Livre, building Go microservices for the delivery pipeline under tight latency. Now at McGraw Hill, building an offer pricing orchestrator that ties together the full pricing chain for products and services across one of the largest edtech e-commerce platforms in the US. 15+ years in, still finding new things to break and fix.",
+      bio: "I started with Dataflex, building ERP and logistics software for freight companies. I then spent a decade in Java, mostly in public accounting, on municipal tax systems and fiscal documents, the kind of software that has to be right. After that came logistics at Ambev and high-volume shipment systems at Mercado Livre, where I built Go microservices for the delivery pipeline under tight latency budgets. Today, at McGraw Hill, I build an offer pricing orchestrator that ties together the full pricing chain for products and services on one of the largest edtech e-commerce platforms in the US.",
+    },
+    agentSkills: {
+      label: 'AI',
+      title: 'Agent skills',
+      lead: "I have always cared about good practices when building systems, in code, in architecture and in the process around them, and working with AI agents hasn't changed that.",
+      body: 'I gathered what I have learned about patterns, mental models and Go into an open set of agent skills. They build on the leading authors on each topic and on the development flow Matt Pocock teaches, and they keep evolving with use and feedback.',
+      points: [
+        { title: 'Task flow', text: 'From an unclear ticket to a reviewed commit: clarify, plan, implement test-first, verify and review.' },
+        { title: 'Go rules', text: 'Style, errors, testing, concurrency and package design, drawn from the Google and Uber guides and Effective Go.' },
+        { title: 'Any agent', text: 'One installer for Claude Code, Codex, Copilot and OpenCode, and the flow works in any language.' },
+      ],
+      browse: 'Browse the skills',
+      source: 'View on GitHub',
     },
     techStack: {
       label: 'Toolkit',
@@ -95,6 +120,7 @@ export const translations: Record<Lang, Translations> = {
     projects: {
       label: 'Code',
       title: 'Selected projects',
+      featured: 'Featured',
     },
     articles: {
       label: 'Writing',
@@ -112,7 +138,7 @@ export const translations: Record<Lang, Translations> = {
     contact: {
       label: 'Connect',
       title: 'Get in touch',
-      subtitle: 'Inbox open. Drop me a line about Go, distributed systems, or just to say hi.',
+      subtitle: 'Inbox open. Drop me a line about Go, distributed systems or just to say hi.',
     },
     footer: {
       builtWith: 'Built with Astro · Hosted on GitHub Pages',
@@ -129,18 +155,32 @@ export const translations: Record<Lang, Translations> = {
       stack: 'Tecnologias',
       work: 'Experiência',
       projects: 'Projetos',
+      skills: 'Skills',
       articles: 'Artigos',
       carousels: 'Posts',
       contact: 'Contato',
     },
     hero: {
       eyebrow: 'Senior Software Engineer',
-      bio: '15+ anos de engenharia de software. Desde 2022 em Go, construindo sistemas distribuídos de alto volume em ambientes onde indisponibilidade e inconsistência custam caro.',
+      bio: 'Desenvolvo software há mais de 15 anos, com Go desde 2022, em sistemas distribuídos de alto volume onde um valor errado custa caro.',
     },
     about: {
       label: 'Sobre',
       title: 'Sobre mim',
-      bio: 'A primeira linguagem foi Dataflex, desenvolvendo sistemas de ERP e logística para transportadoras. Depois uma década em Java, com foco em contabilidade pública: tributação municipal, documentos fiscais, software que não tem margem para erro. Na sequência, logística na Ambev e sistemas de alto volume no Mercado Livre, onde construí microsserviços em Go para a operação de entregas com exigências rígidas de latência. Hoje na McGraw Hill, desenvolvendo um orquestrador de preços de ofertas que integra toda a cadeia de precificação de produtos e serviços do e-commerce de uma das maiores edtechs dos EUA. 15+ anos de carreira, ainda com coisas novas para quebrar e consertar.',
+      bio: 'Comecei com Dataflex, desenvolvendo sistemas de ERP e logística para transportadoras. Depois passei uma década em Java, quase toda em contabilidade pública, com tributação municipal e documentos fiscais, software que não tem margem para erro. Em seguida vieram a logística na Ambev e os sistemas de alto volume do Mercado Livre, onde construí microsserviços em Go para a operação de entregas com exigências rígidas de latência. Hoje, na McGraw Hill, desenvolvo um orquestrador de preços de ofertas que integra toda a cadeia de precificação de produtos e serviços do e-commerce de uma das maiores edtechs dos EUA.',
+    },
+    agentSkills: {
+      label: 'IA',
+      title: 'Skills de agente',
+      lead: 'Sempre me preocupei com boas práticas ao construir sistemas, no código, na arquitetura e nos processos em volta deles, e trabalhar com agentes de IA não mudou isso.',
+      body: 'Reuni o que aprendi sobre padrões, modelos mentais e Go num conjunto aberto de skills de agente. Elas se baseiam nos principais autores de cada tema e no fluxo de desenvolvimento que o Matt Pocock ensina, e continuam evoluindo com o uso e com feedback.',
+      points: [
+        { title: 'Fluxo de tarefa', text: 'Do ticket ambíguo ao commit revisado: esclarecer, planejar, implementar com teste primeiro, verificar e revisar.' },
+        { title: 'Regras de Go', text: 'Estilo, erros, testes, concorrência e desenho de pacotes, a partir dos guias do Google e da Uber e do Effective Go.' },
+        { title: 'Qualquer agente', text: 'Um instalador para Claude Code, Codex, Copilot e OpenCode, e o fluxo funciona em qualquer linguagem.' },
+      ],
+      browse: 'Conheça as skills',
+      source: 'Ver no GitHub',
     },
     techStack: {
       label: 'Ferramentas',
@@ -154,6 +194,7 @@ export const translations: Record<Lang, Translations> = {
     projects: {
       label: 'Código',
       title: 'Projetos',
+      featured: 'Destaque',
     },
     articles: {
       label: 'Escrita',
@@ -171,7 +212,7 @@ export const translations: Record<Lang, Translations> = {
     contact: {
       label: 'Contato',
       title: 'Entre em contato',
-      subtitle: 'Inbox aberto. Manda uma mensagem sobre Go, sistemas distribuidos, ou só pra trocar ideia.',
+      subtitle: 'Inbox aberto. Manda uma mensagem sobre Go, sistemas distribuídos ou só pra trocar ideia.',
     },
     footer: {
       builtWith: 'Feito com Astro · Hospedado no GitHub Pages',

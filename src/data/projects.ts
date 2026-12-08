@@ -4,9 +4,22 @@ export interface Project {
   descriptionPt: string;
   url: string;
   tags: string[];
+  featured?: boolean;
+  linkLabel?: string;
 }
 
 export const projects: Project[] = [
+  {
+    name: 'skills',
+    description:
+      'Agent skills for software engineering: a task flow from an unclear ticket to a reviewed commit, Go rules drawn from the leading style guides and books, and an installer for Claude Code, Codex, Copilot and OpenCode.',
+    descriptionPt:
+      'Skills de agente para engenharia de software: um fluxo de tarefa do ticket ambíguo ao commit revisado, regras de Go baseadas nos principais guias de estilo e livros, e um instalador para Claude Code, Codex, Copilot e OpenCode.',
+    url: 'https://felipeascari.dev/skills/',
+    tags: ['AI', 'Go'],
+    featured: true,
+    linkLabel: 'felipeascari.dev/skills',
+  },
   {
     name: 'ai-config',
     description:
@@ -55,27 +68,27 @@ export const projects: Project[] = [
   {
     name: 'exchange-crypto-service-api',
     description:
-      'Service API for crypto exchange operations and integrations.',
+      'API for crypto exchange operations and integrations.',
     descriptionPt:
-      'API de serviço para operações e integrações de exchange de criptomoedas.',
+      'API para operações e integrações de exchange de criptomoedas.',
     url: 'https://github.com/fascari/exchange-crypto-service-api',
     tags: ['Go'],
   },
   {
     name: 'go-runtime-demo',
     description:
-      'Educational project focused on runtime and blockchain concepts, keeping the implementation intentionally simple.',
+      'Educational project on runtime and blockchain concepts, with an intentionally simple implementation.',
     descriptionPt:
-      'Projeto educacional focado em conceitos de runtime e blockchain, com implementação intencionalmente simples.',
+      'Projeto educacional sobre conceitos de runtime e blockchain, com implementação propositalmente simples.',
     url: 'https://github.com/fascari/go-runtime-demo',
     tags: ['Go'],
   },
   {
     name: 'offer-eligibility-service',
     description:
-      'Service responsible for evaluating offer eligibility based on business rules and constraints.',
+      'Service that decides whether an offer is eligible, based on business rules and constraints.',
     descriptionPt:
-      'Serviço responsável por avaliar elegibilidade de ofertas com base em regras de negócio e restrições.',
+      'Serviço que decide se uma oferta é elegível, com base em regras de negócio e restrições.',
     url: 'https://github.com/fascari/offer-eligibility-service',
     tags: ['Go'],
   },
