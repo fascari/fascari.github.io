@@ -21,16 +21,6 @@ export const experience: ExperienceEntry[] = [
       'Consolidou regras de precificação de várias fontes internas em uma única API Go, construída com DDD e Clean Architecture, para que o time comercial gerencie a lógica de ofertas em um só lugar. Projetou fluxos serverless na AWS (Lambda, Step Functions, SQS, SNS) que substituíram processos financeiros manuais. O serviço roda com Apdex 0,99 e taxa de erro abaixo de 0,5%. Também contribuiu para a interface administrativa em Angular.',
   },
   {
-    company: 'xAI',
-    role: 'AI Expert Trainer',
-    rolePt: 'AI Expert Trainer',
-    period: 'Apr 2026 - Jun 2026',
-    description:
-      'Contract via micro1. Evaluated Go repositories and ranked model outputs from Grok and Claude Opus. Submitted original Go projects as evaluation benchmarks for model training data.',
-    descriptionPt:
-      'Contrato via micro1. Avaliou repositórios Go e ranqueou respostas do Grok e do Claude Opus. Enviou projetos Go originais como benchmarks de avaliação para dados de treino.',
-  },
-  {
     company: 'Mercado Livre',
     role: 'Senior Engineer',
     rolePt: 'Senior Engineer',
