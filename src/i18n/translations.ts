@@ -93,13 +93,13 @@ export const translations: Record<Lang, Translations> = {
     about: {
       label: 'Background',
       title: 'About me',
-      bio: "I started with Dataflex, building ERP and logistics software for freight companies. I then spent a decade in Java, mostly in public accounting, on municipal tax systems and fiscal documents, the kind of software that has to be right. After that came logistics at Ambev and high-volume shipment systems at Mercado Livre, where I built Go microservices for the delivery pipeline under tight latency budgets. Today, at McGraw Hill, I build an offer pricing orchestrator that ties together the full pricing chain for products and services on one of the largest edtech e-commerce platforms in the US.",
+      bio: "My career started with Dataflex, building ERP and logistics software for freight companies. A decade in Java followed, mostly in public accounting, on municipal tax systems and fiscal documents, the kind of software that has to be right. After that came logistics at Ambev and high-volume shipment systems at Mercado Livre, where I built Go microservices for the delivery pipeline under tight latency budgets. Today, at McGraw Hill, I build an offer pricing orchestrator that ties together the full pricing chain for products and services on one of the largest edtech e-commerce platforms in the US.",
     },
     agentSkills: {
       label: 'AI',
       title: 'Agent skills',
-      lead: "I have always cared about good practices when building systems, in code, in architecture and in the process around them, and working with AI agents hasn't changed that.",
-      body: 'I gathered what I have learned about patterns, mental models and Go into an open set of agent skills. They build on the leading authors on each topic and on the development flow Matt Pocock teaches, and they keep evolving with use and feedback.',
+      lead: "Good practices in code, architecture and process have guided my whole career, and working with AI agents hasn't changed that.",
+      body: 'These open agent skills collect what I\'ve learned about patterns, mental models and Go. They build on the leading authors on each topic and on the development flow Matt Pocock teaches, and they keep evolving with use and feedback.',
       points: [
         { title: 'Task flow', text: 'From an unclear ticket to a reviewed commit: clarify, plan, implement test-first, verify and review.' },
         { title: 'Go rules', text: 'Style, errors, testing, concurrency and package design, drawn from the Google and Uber guides and Effective Go.' },
@@ -167,13 +167,13 @@ export const translations: Record<Lang, Translations> = {
     about: {
       label: 'Sobre',
       title: 'Sobre mim',
-      bio: 'Comecei com Dataflex, desenvolvendo sistemas de ERP e logística para transportadoras. Depois passei uma década em Java, quase toda em contabilidade pública, com tributação municipal e documentos fiscais, software que não tem margem para erro. Em seguida vieram a logística na Ambev e os sistemas de alto volume do Mercado Livre, onde construí microsserviços em Go para a operação de entregas com exigências rígidas de latência. Hoje, na McGraw Hill, desenvolvo um orquestrador de preços de ofertas que integra toda a cadeia de precificação de produtos e serviços do e-commerce de uma das maiores edtechs dos EUA.',
+      bio: 'Minha carreira começou com Dataflex, desenvolvendo sistemas de ERP e logística para transportadoras. Depois vieram dez anos de Java, quase todos em contabilidade pública, com tributação municipal e documentos fiscais, software que não tem margem para erro. Em seguida vieram a logística na Ambev e os sistemas de alto volume do Mercado Livre, onde construí microsserviços em Go para a operação de entregas com exigências rígidas de latência. Hoje, na McGraw Hill, desenvolvo um orquestrador de preços de ofertas que integra toda a cadeia de precificação de produtos e serviços do e-commerce de uma das maiores edtechs dos EUA.',
     },
     agentSkills: {
       label: 'IA',
       title: 'Skills de agente',
-      lead: 'Sempre me preocupei com boas práticas ao construir sistemas, no código, na arquitetura e nos processos em volta deles, e trabalhar com agentes de IA não mudou isso.',
-      body: 'Reuni o que aprendi sobre padrões, modelos mentais e Go num conjunto aberto de skills de agente. Elas se baseiam nos principais autores de cada tema e no fluxo de desenvolvimento que o Matt Pocock ensina, e continuam evoluindo com o uso e com feedback.',
+      lead: 'Boas práticas em código, arquitetura e processos guiaram toda a minha carreira, e trabalhar com agentes de IA não mudou isso.',
+      body: 'Estas skills de agente, abertas a todos, reúnem o que aprendi sobre padrões, modelos mentais e Go. Elas se baseiam nos principais autores de cada tema e no fluxo de desenvolvimento que o Matt Pocock ensina, e continuam evoluindo com o uso e com feedback.',
       points: [
         { title: 'Fluxo de tarefa', text: 'Do ticket ambíguo ao commit revisado: esclarecer, planejar, implementar com teste primeiro, verificar e revisar.' },
         { title: 'Regras de Go', text: 'Estilo, erros, testes, concorrência e desenho de pacotes, a partir dos guias do Google e da Uber e do Effective Go.' },
