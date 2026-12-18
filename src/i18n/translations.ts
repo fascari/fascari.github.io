@@ -33,6 +33,15 @@ export interface Translations {
     browse: string;
     source: string;
   };
+  goGates: {
+    label: string;
+    title: string;
+    lead: string;
+    body: string;
+    points: { title: string; text: string }[];
+    install: string;
+    source: string;
+  };
   techStack: {
     label: string;
     title: string;
@@ -108,6 +117,19 @@ export const translations: Record<Lang, Translations> = {
       browse: 'Browse the skills',
       source: 'View on GitHub',
     },
+    goGates: {
+      label: 'Tooling',
+      title: 'go-gates',
+      lead: 'A command line tool that checks a Go change in one command, with a clear PASS or FAIL for each check.',
+      body: 'It runs gofmt, go vet, golangci-lint, style rules, the commands your CI runs and the tests. A skipped check is never counted as a pass. It was built for the Go skills above and works the same by hand or in CI.',
+      points: [
+        { title: 'One command', text: 'Format, vet, lint, style rules, your CI commands and tests, only on the files you changed.' },
+        { title: 'No AI involved', text: 'Commands decide pass or fail, so a script, a CI job or an agent can rely on the exit code.' },
+        { title: 'Never edits your code', text: 'It only reads the project. go-gates arch checks a layered service layout and go-gates ide runs JetBrains inspections.' },
+      ],
+      install: 'Install',
+      source: 'View on GitHub',
+    },
     techStack: {
       label: 'Toolkit',
       title: 'Tech stack',
@@ -180,6 +202,19 @@ export const translations: Record<Lang, Translations> = {
         { title: 'Qualquer agente', text: 'Um instalador para Claude Code, Codex, Copilot e OpenCode, e o fluxo funciona em qualquer linguagem.' },
       ],
       browse: 'Conheça as skills',
+      source: 'Ver no GitHub',
+    },
+    goGates: {
+      label: 'Ferramentas',
+      title: 'go-gates',
+      lead: 'Uma ferramenta de linha de comando que verifica uma mudança em Go com um único comando, com PASS ou FAIL claro para cada verificação.',
+      body: 'Ela roda gofmt, go vet, golangci-lint, regras de estilo, os comandos que o seu CI executa e os testes. Uma verificação pulada nunca conta como aprovada. Foi feita para as skills de Go acima e funciona igual à mão ou no CI.',
+      points: [
+        { title: 'Um comando', text: 'Formatação, vet, lint, regras de estilo, comandos do CI e testes, só nos arquivos que você alterou.' },
+        { title: 'Sem IA no meio', text: 'Quem decide PASS ou FAIL são os comandos, então um script, um job de CI ou um agente pode confiar no código de saída.' },
+        { title: 'Não edita o seu código', text: 'Ela só lê o projeto. O go-gates arch confere um layout de serviço em camadas e o go-gates ide roda as inspeções do JetBrains.' },
+      ],
+      install: 'Instalar',
       source: 'Ver no GitHub',
     },
     techStack: {

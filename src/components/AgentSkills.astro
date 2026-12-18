@@ -3,9 +3,11 @@ import type { Translations } from '../i18n/translations';
 
 interface Props {
   t: Translations['agentSkills'];
+  gates: Translations['goGates'];
 }
 
-const { t } = Astro.props;
+const { t, gates } = Astro.props;
+const installCmd = 'go install github.com/fascari/go-gates/cmd/go-gates@v0.1.1';
 ---
 
 <section id="skills">
@@ -30,11 +32,84 @@ const { t } = Astro.props;
         <a class="btn-primary" href="/skills/">{t.browse} →</a>
         <a class="btn-secondary" href="https://github.com/fascari/skills" target="_blank" rel="noopener noreferrer">{t.source} ↗</a>
       </div>
+      <div class="gates-block">
+        <span class="gates-label">{gates.label}</span>
+        <h3 class="gates-title">{gates.title}</h3>
+        <p class="skills-lead">{gates.lead}</p>
+        <p class="skills-body">{gates.body}</p>
+        <div class="skills-points">
+          {gates.points.map((p) => (
+            <div class="skills-point">
+              <span class="point-title">{p.title}</span>
+              <p>{p.text}</p>
+            </div>
+          ))}
+        </div>
+        <div class="gates-install">
+          <span class="install-label">{gates.install}</span>
+          <code>{installCmd}</code>
+        </div>
+        <div class="skills-actions">
+          <a class="btn-secondary" href="https://github.com/fascari/go-gates" target="_blank" rel="noopener noreferrer">{gates.source} ↗</a>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
 <style>
+  .gates-block {
+    margin-top: 36px;
+    padding-top: 32px;
+    border-top: 1px solid var(--accent-border);
+  }
+
+  .gates-label {
+    display: block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 6px;
+  }
+
+  .gates-title {
+    font-size: 1.35rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--text);
+    margin-bottom: 12px;
+  }
+
+  .gates-install {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-top: 20px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 10px 16px;
+    background: rgba(12, 12, 12, 0.6);
+    overflow-x: auto;
+  }
+
+  .install-label {
+    flex-shrink: 0;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--text-subtle);
+  }
+
+  .gates-install code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.82rem;
+    color: var(--text);
+    white-space: nowrap;
+  }
+
   section {
     padding-top: 80px;
   }

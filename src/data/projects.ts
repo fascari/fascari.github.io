@@ -21,6 +21,17 @@ export const projects: Project[] = [
     linkLabel: 'felipeascari.dev/skills',
   },
   {
+    name: 'go-gates',
+    description:
+      'Command line tool that checks a Go change in one command: gofmt, go vet, golangci-lint, style rules, the commands your CI runs and tests, each with a clear PASS or FAIL. Skipped checks never count as a pass. Built for the agent skills, and it works the same by hand or in CI.',
+    descriptionPt:
+      'Ferramenta de linha de comando que verifica uma mudança em Go com um único comando: gofmt, go vet, golangci-lint, regras de estilo, os comandos do seu CI e testes, cada um com PASS ou FAIL claro. Verificações puladas nunca contam como aprovadas. Feita para as skills de agente, e funciona igual à mão ou no CI.',
+    url: 'https://github.com/fascari/go-gates',
+    tags: ['Go', 'AI'],
+    featured: true,
+    linkLabel: 'github.com/fascari/go-gates',
+  },
+  {
     name: 'ai-config',
     description:
       'Shared AI coding rules, workflow skills, and provider configs behind every agentic workflow I run, portable across Copilot, Claude Code, Codex, and opencode.',

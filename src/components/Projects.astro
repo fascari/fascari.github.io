@@ -22,7 +22,7 @@ const { t, lang } = Astro.props;
         <a
           class:list={['project-card', { featured: p.featured }]}
           href={p.url}
-          {...(p.featured ? {} : { target: '_blank', rel: 'noopener noreferrer' })}
+          {...(p.url.startsWith('https://felipeascari.dev') ? {} : { target: '_blank', rel: 'noopener noreferrer' })}
         >
           {p.featured && <span class="card-badge">{t.featured}</span>}
           <div class="card-top">
